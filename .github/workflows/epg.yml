@@ -27,7 +27,10 @@ jobs:
 
       - name: Műsorújság generálása
         working-directory: grabber
-        run: npm run grab --- --channels=../hu_channels.xml --output=../guide.xml --maxConnections=3 --delay=300 --gzip
+        run: npm run grab --- --channels=../hu_channels.xml --output=../guide.xml --maxConnections=3 --delay=300
+
+      - name: Hiányzó csatornák kitöltése és tömörítés
+        run: python3 fill_gaps.py guide.xml guide.xml.gz playlist.m3u
 
       - name: Feltöltés a tárolóba
         run: |
