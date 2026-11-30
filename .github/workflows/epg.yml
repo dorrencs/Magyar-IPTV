@@ -1,0 +1,38 @@
+name: EPG frissítés
+
+on:
+  schedule:
+    - cron: '30 3 * * *'   # naponta egyszer, UTC szerint 03:30
+  workflow_dispatch:        # kézzel is indítható az Actions fülről
+
+permissions:
+  contents: write
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Letöltő eszköz (iptv-org/epg)
+        run: git clone --depth 1 -b master https://github.com/iptv-org/epg.git grabber
+
+      - name: Telepítés
+        working-directory: grabber
+        run: npm install --no-audit --no-fund
+
+      - name: Műsorújság generálása
+        working-directory: grabber
+        run: npm run grab --- --channels=../hu_channels.xml --output=../guide.xml --maxConnections=3 --delay=300 --gzip
+
+      - name: Feltöltés a tárolóba
+        run: |
+          git config user.name "epg-bot"
+          git config user.email "epg-bot@users.noreply.github.com"
+          git add guide.xml.gz
+          git commit -m "EPG frissítés $(date -u +%F)" || exit 0
+          git push
