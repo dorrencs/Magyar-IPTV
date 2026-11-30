@@ -67,8 +67,8 @@
   <channel site="epgshare01.online" site_id="HU1#Zenebutik.hu" lang="hu" xmltv_id="Zenebutik.hu@SD">Zenebutik</channel>
   <channel site="epgshare01.online" site_id="HU1#Dikh.TV.hu" lang="hu" xmltv_id="DikhTV.hu@SD">Dikh TV</channel>
   <channel site="epgshare01.online" site_id="HU1#Muzsika.TV.hu" lang="hu" xmltv_id="MuzsikaTV.hu@SD">Muzsika TV</channel>
-  <channel site="epgshare01.online" site_id="HU1#Eurosport.HD.hu" lang="hu" xmltv_id="Eurosport1.fr@Hungary">Eurosport HD</channel>
-  <channel site="epgshare01.online" site_id="HU1#Eurosport.2.HD.hu" lang="hu" xmltv_id="Eurosport2.fr@Hungary">Eurosport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="HU1#Eurosport.HD.hu" lang="hu" xmltv_id="Eurosport1.fr@Hungary">Eurosport 1</channel>
+  <channel site="epgshare01.online" site_id="HU1#Eurosport.2.HD.hu" lang="hu" xmltv_id="Eurosport2.fr@Hungary">Eurosport 2</channel>
   <channel site="epgshare01.online" site_id="HU1#Sport1.hu" lang="hu" xmltv_id="Sport1.hu@SD">Sport1</channel>
   <channel site="epgshare01.online" site_id="HU1#Sport2.hu" lang="hu" xmltv_id="Sport2.hu@SD">Sport2</channel>
   <channel site="epgshare01.online" site_id="HU1#Spíler1.TV.hu" lang="hu" xmltv_id="Spiler1.hu@SD">Spíler1 TV</channel>
