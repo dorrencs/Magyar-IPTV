@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mediaklikk.hu" site_id="1" lang="hu" xmltv_id="M1.hu@HD">M1</channel>
+  <channel site="mediaklikk.hu" site_id="2" lang="hu" xmltv_id="M2.hu@SD">M2</channel>
+  <channel site="mediaklikk.hu" site_id="3" lang="hu" xmltv_id="Duna.hu@SD">Duna</channel>
+  <channel site="mediaklikk.hu" site_id="4" lang="hu" xmltv_id="DunaWorld.hu@SD">Duna World</channel>
+  <channel site="mediaklikk.hu" site_id="30" lang="hu" xmltv_id="M4Sport.hu@SD">M4 Sport</channel>
+  <channel site="mediaklikk.hu" site_id="33" lang="hu" xmltv_id="M5.hu@SD">M5</channel>
+  <channel site="epgshare01.online" site_id="HU1#Euronews.hu" lang="hu" xmltv_id="EuronewsHungarian.fr@SD">Euronews</channel>
+  <channel site="epgshare01.online" site_id="HU1#AXN.hu" lang="hu" xmltv_id="AXNCEE.es@Hungary">AXN</channel>
+  <channel site="epgshare01.online" site_id="HU1#AMC.hu" lang="hu" xmltv_id="AMCEurope.uk@Hungary">AMC</channel>
+  <channel site="epgshare01.online" site_id="HU1#Film4.hu" lang="hu" xmltv_id="Film4.hu@SD">Film4</channel>
+  <channel site="epgshare01.online" site_id="HU1#Max4.hu" lang="hu" xmltv_id="MAX4.hu@SD">Max4</channel>
+  <channel site="epgshare01.online" site_id="HU1#Galaxy4.hu" lang="hu" xmltv_id="Galaxy4.hu@SD">Galaxy4</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV4.hu" lang="hu" xmltv_id="TV4.hu@SD">TV4</channel>
+  <channel site="epgshare01.online" site_id="HU1#Film.Café.hu" lang="hu" xmltv_id="FilmCafe.hu@Hungary">Film Café</channel>
+  <channel site="epgshare01.online" site_id="HU1#Film+.hu" lang="hu" xmltv_id="FilmPlus.hu@SD">Film+</channel>
+  <channel site="epgshare01.online" site_id="HU1#Mozi+.hu" lang="hu" xmltv_id="MoziPlus.hu@SD">Mozi+</channel>
+  <channel site="epgshare01.online" site_id="HU1#Moziklub.hu" lang="hu" xmltv_id="Moziklub.hu@SD">Moziklub</channel>
+  <channel site="epgshare01.online" site_id="HU1#Sorozat+.hu" lang="hu" xmltv_id="SorozatPlus.hu@SD">Sorozat+</channel>
+  <channel site="epgshare01.online" site_id="HU1#SorozatKlub.hu" lang="hu" xmltv_id="Sorozatklub.hu@SD">SorozatKlub</channel>
+  <channel site="epgshare01.online" site_id="HU1#Moziverzum.hu" lang="hu" xmltv_id="Moziverzum.hu@SD">Moziverzum</channel>
+  <channel site="epgshare01.online" site_id="HU1#Magyar.Mozi.TV.hu" lang="hu" xmltv_id="MagyarMoziTV.hu@SD">Magyar Mozi TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Story4.hu" lang="hu" xmltv_id="Story4.hu@SD">Story4</channel>
+  <channel site="epgshare01.online" site_id="HU1#Viasat.2.hu" lang="hu" xmltv_id="Viasat2.hu@SD">Viasat 2</channel>
+  <channel site="epgshare01.online" site_id="HU1#Viasat.3.hu" lang="hu" xmltv_id="Viasat3.hu@SD">Viasat 3</channel>
+  <channel site="epgshare01.online" site_id="HU1#Viasat.6.hu" lang="hu" xmltv_id="Viasat6.hu@SD">Viasat 6</channel>
+  <channel site="epgshare01.online" site_id="HU1#Prime.hu" lang="hu" xmltv_id="Prime.hu@SD">Prime</channel>
+  <channel site="epgshare01.online" site_id="HU1#Izaura.TV.hu" lang="hu" xmltv_id="IzauraTV.hu@SD">Izaura TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Jocky.TV.hu" lang="hu" xmltv_id="JockyTV.hu@SD">Jocky TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV2.hu" lang="hu" xmltv_id="TV2.hu@SD">TV2</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV2.Comedy.hu" lang="hu" xmltv_id="TV2Comedy.hu@SD">TV2 Comedy</channel>
+  <channel site="epgshare01.online" site_id="HU1#Super.TV2.hu" lang="hu" xmltv_id="SuperTV2.hu@SD">Super TV2</channel>
+  <channel site="epgshare01.online" site_id="HU1#RTL.hu" lang="hu" xmltv_id="RTL.hu@SD">RTL</channel>
+  <channel site="epgshare01.online" site_id="HU1#RTL.KETTŐ.hu" lang="hu" xmltv_id="RTLKetto.hu@SD">RTL KETTŐ</channel>
+  <channel site="epgshare01.online" site_id="HU1#RTL.HÁROM.hu" lang="hu" xmltv_id="RTLHarom.hu@SD">RTL HÁROM</channel>
+  <channel site="epgshare01.online" site_id="HU1#RTL.GOLD.hu" lang="hu" xmltv_id="RTLGold.hu@SD">RTL GOLD</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV2.Klub.hu" lang="hu" xmltv_id="FEM3.hu@SD">TV2 Klub</channel>
+  <channel site="epgshare01.online" site_id="HU1#OzoneTv.hu" lang="hu" xmltv_id="OzoneTV.hu@SD">OzoneTv</channel>
+  <channel site="epgshare01.online" site_id="HU1#Discovery.Channel.hu" lang="hu" xmltv_id="DiscoveryChannel.hu@SD">Discovery Channel</channel>
+  <channel site="epgshare01.online" site_id="HU1#National.Geographic.hu" lang="hu" xmltv_id="NationalGeographic.hu@SD">National Geographic</channel>
+  <channel site="epgshare01.online" site_id="HU1#National.Geographic.Wild.hu" lang="hu" xmltv_id="NationalGeographicWild.hu@SD">National Geographic Wild</channel>
+  <channel site="epgshare01.online" site_id="HU1#Spektrum.hu" lang="hu" xmltv_id="Spektrum.hu@SD">Spektrum</channel>
+  <channel site="epgshare01.online" site_id="HU1#Animal.Planet.HD.hu" lang="hu" xmltv_id="AnimalPlanet.hu@SD">Animal Planet HD</channel>
+  <channel site="epgshare01.online" site_id="HU1#BBC.Earth.hu" lang="hu" xmltv_id="BBCEarth.uk@Hungary">BBC Earth</channel>
+  <channel site="epgshare01.online" site_id="HU1#History.Channel.hu" lang="hu" xmltv_id="History.hu@SD">History Channel</channel>
+  <channel site="epgshare01.online" site_id="HU1#ID:.Investigation.Discovery.hu" lang="hu" xmltv_id="InvestigationDiscovery.hu@SD">ID: Investigation Discovery</channel>
+  <channel site="epgshare01.online" site_id="HU1#Fishing.and.Hunting.Channel.hu" lang="hu" xmltv_id="TheFishingHuntingChannel.hu@HD">Fishing and Hunting Channel</channel>
+  <channel site="epgshare01.online" site_id="HU1#HGTV.hu" lang="hu" xmltv_id="HGTV.hu@SD">HGTV</channel>
+  <channel site="epgshare01.online" site_id="HU1#LifeTv.hu" lang="hu" xmltv_id="LifeTV.hu@SD">LifeTv</channel>
+  <channel site="epgshare01.online" site_id="HU1#RTL.OTTHON.hu" lang="hu" xmltv_id="RTLOtthon.hu@SD">RTL OTTHON</channel>
+  <channel site="epgshare01.online" site_id="HU1#Spektrum.Home.hu" lang="hu" xmltv_id="SpektrumHome.hu@SD">Spektrum Home</channel>
+  <channel site="epgshare01.online" site_id="HU1#TLC.hu" lang="hu" xmltv_id="TLC.hu@SD">TLC</channel>
+  <channel site="epgshare01.online" site_id="HU1#Travel.Channel.HD.hu" lang="hu" xmltv_id="TravelChannel.hu@SD">Travel Channel HD</channel>
+  <channel site="epgshare01.online" site_id="HU1#Food.Network.hu" lang="hu" xmltv_id="FoodNetwork.hu@SD">Food Network</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV2.Séf.hu" lang="hu" xmltv_id="TV2Sef.hu@SD">TV2 Séf</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV.Paprika.hu" lang="hu" xmltv_id="TVPaprika.hu@SD">TV Paprika</channel>
+  <channel site="epgshare01.online" site_id="HU1#Disney.Channel.hu" lang="hu" xmltv_id="DisneyChannel.hu@SD">Disney Channel</channel>
+  <channel site="epgshare01.online" site_id="HU1#JimJam.hu" lang="hu" xmltv_id="JimJam.hu@SD">JimJam</channel>
+  <channel site="epgshare01.online" site_id="HU1#Kölyökklub.hu" lang="hu" xmltv_id="Kolyokklub.hu@SD">Kölyökklub</channel>
+  <channel site="epgshare01.online" site_id="HU1#Minimax.hu" lang="hu" xmltv_id="Minimax.hu@SD">Minimax</channel>
+  <channel site="epgshare01.online" site_id="HU1#Nick.Jr..hu" lang="hu" xmltv_id="NickJr.hu@SD">Nick Jr.</channel>
+  <channel site="epgshare01.online" site_id="HU1#Nickelodeon.hu" lang="hu" xmltv_id="Nickelodeon.hu@SD">Nickelodeon</channel>
+  <channel site="epgshare01.online" site_id="HU1#Nicktoons.hu" lang="hu" xmltv_id="Nicktoons.hu@SD">Nicktoons</channel>
+  <channel site="epgshare01.online" site_id="HU1#TV2.Kids.hu" lang="hu" xmltv_id="TV2Kids.hu@SD">TV2 Kids</channel>
+  <channel site="epgshare01.online" site_id="HU1#Sláger.TV.hu" lang="hu" xmltv_id="SlagerTV.hu@SD">Sláger TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Zenebutik.hu" lang="hu" xmltv_id="Zenebutik.hu@SD">Zenebutik</channel>
+  <channel site="epgshare01.online" site_id="HU1#Dikh.TV.hu" lang="hu" xmltv_id="DikhTV.hu@SD">Dikh TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Muzsika.TV.hu" lang="hu" xmltv_id="MuzsikaTV.hu@SD">Muzsika TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Eurosport.HD.hu" lang="hu" xmltv_id="Eurosport1.fr@Hungary">Eurosport HD</channel>
+  <channel site="epgshare01.online" site_id="HU1#Eurosport.2.HD.hu" lang="hu" xmltv_id="Eurosport2.fr@Hungary">Eurosport 2 HD</channel>
+  <channel site="epgshare01.online" site_id="HU1#Sport1.hu" lang="hu" xmltv_id="Sport1.hu@SD">Sport1</channel>
+  <channel site="epgshare01.online" site_id="HU1#Sport2.hu" lang="hu" xmltv_id="Sport2.hu@SD">Sport2</channel>
+  <channel site="epgshare01.online" site_id="HU1#Spíler1.TV.hu" lang="hu" xmltv_id="Spiler1.hu@SD">Spíler1 TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Spíler2.TV.hu" lang="hu" xmltv_id="Spiler2.hu@SD">Spíler2 TV</channel>
+  <channel site="epgshare01.online" site_id="HU1#Aréna4.hu" lang="hu" xmltv_id="Arena4.hu@SD">Aréna4</channel>
+  <channel site="epgshare01.online" site_id="HU1#Match.4.hu" lang="hu" xmltv_id="Match4.hu@SD">Match 4</channel>
+</channels>
